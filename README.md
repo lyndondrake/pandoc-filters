@@ -79,4 +79,4 @@ CC-BY-SA-3.0. See [LICENSE](LICENSE).
 
 ## See also
 
-This filter is also included in the [sbl-csl](https://github.com/ldrake/sbl-csl) repository for use with the SBL (Society of Biblical Literature) citation system.
+This filter is also included in the [sbl-csl](https://github.com/lyndondrake/sbl-csl) repository for use with the SBL (Society of Biblical Literature) citation system.
